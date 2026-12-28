@@ -15,4 +15,4 @@ try {
   console.error(`could not copy PREDICTED.json from ${botDir}: ${(err as Error).message}`);
   process.exit(1);
 }
-console.log('PREDICTED.json copied to output');
+console.log('Harbor Forex Trend: PREDICTED.json bind receipt copied to output');
